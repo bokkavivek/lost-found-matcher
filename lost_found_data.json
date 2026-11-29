@@ -1,0 +1,29 @@
+[
+  {
+    "id": "L101",
+    "type": "lost",
+    "category": "Electronics",
+    "description": "earphones",
+    "location": "college canteen",
+    "date": "2026-11-29",
+    "status": "Open"
+  },
+  {
+    "id": "L102",
+    "type": "lost",
+    "category": "Wallet",
+    "description": "i lost my wallet at college car parking",
+    "location": "college car parking",
+    "date": "2026-11-29",
+    "status": "Open"
+  },
+  {
+    "id": "F101",
+    "type": "found",
+    "category": "Wallet",
+    "description": "i lost my wallet at college car parking",
+    "location": "college car parking",
+    "date": "2026-11-29",
+    "status": "Returned"
+  }
+]
